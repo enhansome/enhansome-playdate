@@ -131,7 +131,7 @@
                         "open_issues": 23,
                         "owner": "rxi",
                         "repo": "lume",
-                        "stars": 1249,
+                        "stars": 1250,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:31:39.967Z"
@@ -152,7 +152,7 @@
                         "open_issues": 15,
                         "owner": "kikito",
                         "repo": "bump.lua",
-                        "stars": 1105,
+                        "stars": 1106,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:31:39.967Z"
@@ -268,7 +268,7 @@
                         "open_issues": 22,
                         "owner": "NobleRobot",
                         "repo": "NobleEngine",
-                        "stars": 517,
+                        "stars": 519,
                         "topics": [
                           "2d-game-engine",
                           "game-development",
@@ -1421,7 +1421,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:41:31.998Z",
+    "last_updated": "2026-11-29T21:41:38.184Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome resources for Playdate (https://play.date) game development and the Playdate SDK (https://play.date/dev/)",
