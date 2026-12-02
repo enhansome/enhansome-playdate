@@ -23,11 +23,11 @@
                             "id": 688447185,
                             "language": "Rust",
                             "license": "MIT",
-                            "last_commit": "2026-11-27T23:20:17Z",
+                            "last_commit": "2026-12-01T05:38:38Z",
                             "open_issues": 115,
                             "owner": "boozook",
                             "repo": "playdate",
-                            "stars": 195,
+                            "stars": 196,
                             "topics": [
                               "build-system",
                               "build-tool",
@@ -194,7 +194,7 @@
                         "open_issues": 0,
                         "owner": "bakpakin",
                         "repo": "tiny-ecs",
-                        "stars": 791,
+                        "stars": 792,
                         "topics": [
                           "entity-component",
                           "entity-component-system",
@@ -298,7 +298,7 @@
                         "open_issues": 0,
                         "owner": "rxi",
                         "repo": "tick",
-                        "stars": 209,
+                        "stars": 210,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:31:39.967Z"
@@ -340,7 +340,7 @@
                         "open_issues": 1,
                         "owner": "Whitebrim",
                         "repo": "AnimatedSprite",
-                        "stars": 169,
+                        "stars": 170,
                         "topics": [
                           "animation",
                           "library",
@@ -664,7 +664,7 @@
                     "open_issues": 15,
                     "owner": "pd-rs",
                     "repo": "crankstart",
-                    "stars": 261,
+                    "stars": 262,
                     "topics": [
                       "game",
                       "panic",
@@ -1421,7 +1421,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:38:06.151Z",
+    "last_updated": "2026-12-02T12:24:18.811Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome resources for Playdate (https://play.date) game development and the Playdate SDK (https://play.date/dev/)",
@@ -1433,7 +1433,7 @@
       "open_issues": 8,
       "owner": "sayhiben",
       "repo": "awesome-playdate",
-      "stars": 701,
+      "stars": 702,
       "topics": [
         "awesome",
         "awesome-list",
